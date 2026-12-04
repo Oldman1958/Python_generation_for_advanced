@@ -1,0 +1,13 @@
+Croatia	3_822_345
+Georgia	3_804_642
+Eritrea	3_682_669
+Mongolia	3_556_798
+Uruguay	3_382_537
+Puerto Rico	3_222_688
+Qatar	3_173_559
+Namibia	3_153_246
+Bosnia and Herzegovina	3_114_242
+Moldova	2_961_253
+Armenia	2_930_915
+Gambia	2_884_079
+Jamaica	2_833_403
